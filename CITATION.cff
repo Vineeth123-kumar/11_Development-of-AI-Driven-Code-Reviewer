@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "AI-Driven Code Reviewer: An Automated Feedback System for Programming Assignments"
+message: "If you use this project, please cite it using the following reference."
+type: software
+
+authors:
+  - given-names: YourFirstName
+    family-names: YourLastName
+
+version: 1.0.0
+date-released: 2025-01-01
+
+abstract: >
+  This project presents an AI-driven code reviewer designed to provide automated,
+  structured feedback for programming assignments. The system integrates static
+  code analysis using abstract syntax trees (AST), large language model-based
+  reasoning, and a web-based dashboard to assist students and instructors in
+  improving code quality, correctness, and learning outcomes.
+
+keywords:
+  - AI-Driven Code Review
+  - Automated Feedback
+  - Programming Education
+  - Static Code Analysis
+  - Abstract Syntax Tree
+  - Large Language Models
+
+repository-code: https:https://github.com/Vineeth123-kumar/11_Development-of-AI-Driven-Code-Reviewer
+license: MIT
