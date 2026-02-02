@@ -1,0 +1,33 @@
+import numpy as np
+from textblob import TextBlob
+
+data = np.array([10, 20, 30, 40, 50])
+average = np.mean(data)
+print("Average value:", average)
+
+def factorial(n):
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    print(result)
+
+factorial(5)
+
+print("(sentiment analysis)")
+text = "This project is very useful and interesting"
+blob = TextBlob(text)
+print("Sentiment:", blob.sentiment)
+
+scores = np.array([1, 2, 3, 4])
+prediction = np.median(scores)
+print("Predicted score:", prediction)
+
+print("(logic)")
+def ai_explain(error):
+    explanations = {
+        "syntax": "Syntax errors occur when code rules are violated",
+        "indentation": "Indentation errors occur when code spacing is not aligned properly"
+    }
+    return explanations.get(error, "Unknown error")
+
+print(ai_explain("indentation"))
